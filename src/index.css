@@ -1,0 +1,13 @@
+body{margin:0;font-family:system-ui,'Noto Sans KR',sans-serif;background:#f4f7f5;color:#1b2a22}
+.wrap{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.6rem;margin:0 0 4px}.sub{color:#5b6b62;margin:0 0 20px}
+.card{background:#fff;border-radius:12px;padding:16px;margin-bottom:16px;box-shadow:0 1px 4px #0001}
+.row{display:flex;gap:8px;margin-bottom:8px}
+input{padding:8px;border:1px solid #c5d0c9;border-radius:8px;font-size:1rem;min-width:0}
+.row input:first-child{flex:2}.row input:nth-child(2){flex:1}
+button{padding:8px 14px;border:0;border-radius:8px;background:#1f7a4d;color:#fff;font-size:1rem;cursor:pointer}
+button.ghost{background:#e3ece6;color:#1f7a4d}
+.big{font-size:2rem;font-weight:700;color:#1f7a4d}
+table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{text-align:right;padding:6px 4px;border-bottom:1px solid #e5ebe7}
+th:first-child,td:first-child{text-align:left}.msg{color:#b3261e}.note{font-size:.8rem;color:#5b6b62}
+select{padding:8px;border:1px solid #c5d0c9;border-radius:8px;font-size:1rem;flex:1;min-width:0}
